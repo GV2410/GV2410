@@ -82,15 +82,21 @@ Power BI · Excel · Google Sheets · Apps Script · HubSpot · Zoho CRM · Zapi
 
 ## GitHub activity
 
-I keep my work public as I build, test and improve projects. GitHub's contribution calendar below this README shows my activity over time.
+<div align="center">
+
+<a href="https://github.com/GV2410?tab=overview">
+  <img src="https://ghchart.rshah.org/38BDAE/GV2410" alt="Gwal's GitHub contribution calendar" width="96%"/>
+</a>
 
 <p>
   <a href="https://github.com/GV2410?tab=overview">Contribution calendar</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/GV2410?tab=repositories">All repositories</a>
+  <a href="https://github.com/GV2410?tab=repositories">Repositories</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/GV2410?tab=projects">Projects</a>
 </p>
+
+</div>
 
 ---
 
