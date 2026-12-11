@@ -28,37 +28,27 @@ I work at the intersection of **data, business, and technology**. I like underst
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GV2410/Startup-Operational-Chaos-Index">Operational Chaos Index</a></h3>
-      Exploring whether task delays, workload concentration and communication gaps can be combined into a useful signal of operational friction for early-stage teams.
-      <br/><sub>Python · Pandas · Streamlit · Business Analytics</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GV2410/RLBitcoin-Trading-Research">RL Bitcoin Trading Research</a></h3>
-      A research-oriented project exploring reinforcement learning for trading decisions, with attention to evaluation, risk and the limitations of backtests.
-      <br/><sub>Python · Reinforcement Learning · Quantitative Research</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GV2410/Customer-Churn-Prediction-App">Customer Churn: Prediction to Action</a></h3>
-      A churn-risk prototype that connects customer propensity to an explicit retention-economics decision, rather than stopping at a prediction score.
-      <br/><sub>Python · Scikit-learn · Streamlit · Customer Analytics</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GV2410/resume-jd-compatibility">Resume × Job Description</a></h3>
-      Exploring how data and text-based methods can make resume-to-role alignment easier to evaluate.
-      <br/><sub>Python · NLP · Data Processing</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GV2410/DWP-TECH-LAB">DWP Tech Lab</a></h3>
-      A workspace for technical experiments, prototypes, and project development.
-      <br/><sub>Development · Experiments · Prototyping</sub>
-    </td>
-  </tr>
-</table>
+A few projects where I'm exploring how data can support practical decisions.
+
+**[Operational Chaos Index](https://github.com/GV2410/Startup-Operational-Chaos-Index)**  
+Exploring whether task delays, workload concentration and communication gaps can be combined into a useful signal of operational friction for early-stage teams.  
+<sub>Python · Pandas · Streamlit · Business Analytics</sub>
+
+**[RL Bitcoin Trading Research](https://github.com/GV2410/RLBitcoin-Trading-Research)**  
+A research-oriented project exploring reinforcement learning for trading decisions, with attention to evaluation, risk and the limitations of backtests.  
+<sub>Python · Reinforcement Learning · Quantitative Research</sub>
+
+**[Customer Churn: Prediction to Action](https://github.com/GV2410/Customer-Churn-Prediction-App)**  
+A churn-risk prototype that connects customer propensity to retention economics, budget allocation and experiment thinking rather than stopping at a prediction score.  
+<sub>Python · Scikit-learn · Streamlit · Customer Analytics</sub>
+
+**[Resume × Job Description](https://github.com/GV2410/resume-jd-compatibility)**  
+Exploring how data and text-based methods can make resume-to-role alignment easier to evaluate.  
+<sub>Python · NLP · Data Processing</sub>
+
+**[DWP Tech Lab](https://github.com/GV2410/DWP-TECH-LAB)**  
+A workspace for technical experiments, prototypes and project development.  
+<sub>Development · Experiments · Prototyping</sub>
 
 ## Toolkit
 
