@@ -84,24 +84,18 @@ Power BI · Excel · Google Sheets · Apps Script · HubSpot · Zoho CRM · Zapi
 
 <div align="center">
 
+<!-- This card is generated daily by GitHub Actions in .github/workflows/profile-metrics.yml -->
 <a href="https://github.com/GV2410?tab=repositories">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=GV2410&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+  <img width="100%" src="https://raw.githubusercontent.com/GV2410/GV2410/main/github-metrics.svg" alt="Live GitHub profile metrics: contribution activity, languages and repository highlights"/>
 </a>
-<a href="https://github.com/GV2410?tab=repositories">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GV2410&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top programming languages"/>
-</a>
-<br/>
-<img width="70%" src="https://streak-stats.demolab.com?user=GV2410&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
-<br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=GV2410&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub activity graph"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=GV2410&style=flat-square&color=2C5364&label=PROFILE+VIEWS" alt="Profile views"/>
+<sub>Updated automatically by GitHub Actions. Metrics appear after the first successful workflow run.</sub>
 
 </div>
+
+## A small note on how I build
+
+I’m less interested in collecting tools than in using them to answer useful questions. The projects above are my working notebook: some are experiments, some are research, and some are attempts to make everyday business problems easier to reason about.
 
 ---
 
