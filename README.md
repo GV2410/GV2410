@@ -82,20 +82,15 @@ Power BI · Excel · Google Sheets · Apps Script · HubSpot · Zoho CRM · Zapi
 
 ## GitHub activity
 
-<div align="center">
+I keep my work public as I build, test and improve projects. GitHub's contribution calendar below this README shows my activity over time.
 
-<!-- This card is generated daily by GitHub Actions in .github/workflows/profile-metrics.yml -->
-<a href="https://github.com/GV2410?tab=repositories">
-  <img width="100%" src="https://raw.githubusercontent.com/GV2410/GV2410/main/github-metrics.svg" alt="Live GitHub profile metrics: contribution activity, languages and repository highlights"/>
-</a>
-
-<sub>Updated automatically by GitHub Actions. Metrics appear after the first successful workflow run.</sub>
-
-</div>
-
-## A small note on how I build
-
-I’m less interested in collecting tools than in using them to answer useful questions. The projects above are my working notebook: some are experiments, some are research, and some are attempts to make everyday business problems easier to reason about.
+<p>
+  <a href="https://github.com/GV2410?tab=overview">Contribution calendar</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/GV2410?tab=repositories">All repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/GV2410?tab=projects">Projects</a>
+</p>
 
 ---
 
