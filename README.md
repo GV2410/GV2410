@@ -43,6 +43,11 @@ I work at the intersection of **data, business, and technology**. I like underst
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/GV2410/Customer-Churn-Prediction-App">Customer Churn: Prediction to Action</a></h3>
+      A churn-risk prototype that connects customer propensity to an explicit retention-economics decision, rather than stopping at a prediction score.
+      <br/><sub>Python · Scikit-learn · Streamlit · Customer Analytics</sub>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/GV2410/resume-jd-compatibility">Resume × Job Description</a></h3>
       Exploring how data and text-based methods can make resume-to-role alignment easier to evaluate.
       <br/><sub>Python · NLP · Data Processing</sub>
