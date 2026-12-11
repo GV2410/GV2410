@@ -10,7 +10,6 @@
 
 <p>
   <a href="https://github.com/GV2410"><img src="https://img.shields.io/badge/GitHub-GV2410-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Focus-Analytics%20%26%20Strategy-168F83?style=flat-square" alt="Focus"/>
 </p>
 
@@ -47,7 +46,7 @@ I work at the intersection of **data, business, and technology**. I like underst
 <img src="https://skillicons.dev/icons?i=python,mysql,postgres" alt="Python and SQL tools"/>
 
 **Development & Cloud**  
-<img src="https://skillicons.dev/icons?i=aws,github, javascript" alt="Cloud and development tools"/>
+<img src="https://skillicons.dev/icons?i=aws,github,git" alt="Cloud and development tools"/>
 
 **Business & workflow tools**  
 Power BI · Excel · Google Sheets · Apps Script · HubSpot · Zoho CRM · Zapier · AppSheet · Apollo · LinkedIn Sales Navigator
